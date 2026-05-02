@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محلة مسير الرقمية</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div style="font-weight: bold;">محلة مسير 🛡️</div>
+    <div class="nav-links">
+        <a href="#" onclick="show('home')">الرئيسية</a>
+        <a href="#" onclick="show('clinics')">العيادات</a>
+        <a href="#" onclick="show('market')">السوق</a>
+        <a href="#" onclick="show('about')">عن القرية</a>
+    </div>
+</nav>
+
+<section id="home" class="active">
+    <h1>مرحباً بكم في منصة محلة مسير</h1>
+    <div class="card">
+        <h3>أرقام الطوارئ</h3>
+        <p>إسعاف: 123 | مطافئ: 180</p>
+    </div>
+</section>
+
+<section id="clinics">
+    <h2>دليل الأطباء</h2>
+    <input type="text" id="searchDoc" placeholder="ابحث عن طبيب..." onkeyup="filterList('doctorList', this.value)">
+    <div id="doctorList"></div>
+</section>
+
+<section id="market">
+    <h2>سوق القرية</h2>
+    <input type="text" id="searchMarket" placeholder="ابحث عن منتج..." onkeyup="filterList('marketList', this.value)">
+    <div id="marketList"></div>
+</section>
+
+<section id="about">
+    <h2>📍 عن محلة مسير</h2>
+    <div class="card">
+        <p>قرية محلة مسير، مركز قطور، الغربية. منصة رقمية تهدف لربط أهالي القرية بالخدمات المتاحة.</p>
+        <div class="map-container">
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3434.6!2d30.9!3d30.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDU0JzAwLjAiTiAzMMKwNTQnMDAuMCJF!5e0!3m2!1sar!2seg!4v1600000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
